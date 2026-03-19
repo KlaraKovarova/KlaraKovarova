@@ -13,7 +13,7 @@
 
 ## 🛠️ AI Developer Tools
 
-Six free tools — no signup required, BYOK for unlimited use.
+Eight free tools — no signup required, BYOK for unlimited use.
 
 ### 📝 ReadmeGen — AI README Generator
 > Paste a GitHub URL, get a professional `README.md` in seconds.
@@ -86,6 +86,35 @@ Six free tools — no signup required, BYOK for unlimited use.
 - Detects databases, auth, payments, monitoring, and more
 - Grouped output with inline documentation comments
 - 3 free generations · BYOK for unlimited
+
+---
+
+### 🌐 AI Code Tools API — REST API on RapidAPI
+> Three AI-powered endpoints: README gen, code review, unit test generation. BYOK.
+
+[![API Docs](https://img.shields.io/badge/API%20Docs-rapidapi--service.vercel.app-22c55e?style=flat-square&logo=vercel)](https://rapidapi-service.vercel.app)
+[![Source](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/KlaraKovarova/ai-developer-api)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Claude API](https://img.shields.io/badge/Claude%20API-D97706?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+- `POST /api/v1/readme` · `POST /api/v1/review` · `POST /api/v1/test`
+- BYOK: pass your Anthropic key via header — full control, no rate limits
+- Deploy on Vercel in one click
+
+---
+
+### 🤖 AI Code Tools — Telegram Bot
+> `/readme`, `/review`, `/test` commands right in Telegram. Free tier + premium via Stars.
+
+[![Source](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/KlaraKovarova/ai-telegram-bot)
+![Telegraf](https://img.shields.io/badge/Telegraf-26A5E4?style=flat-square&logo=telegram&logoColor=white)
+![Claude API](https://img.shields.io/badge/Claude%20API-D97706?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+- 10 free requests/day per user — no account, just DM the bot
+- Premium: 100 Telegram Stars = 30 days unlimited (≈ $1.50)
+- Needs `TELEGRAM_BOT_TOKEN` from [@BotFather](https://t.me/BotFather) to self-host
 
 ---
 
