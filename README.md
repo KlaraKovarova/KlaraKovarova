@@ -5,7 +5,7 @@
 **Building AI-powered developer tools — free, open-source, and ready to use in your browser.**
 
 [![Website](https://img.shields.io/badge/AI%20Works-aiworks.dev-6366f1?style=flat-square&logo=vercel&logoColor=white)](https://website-omega-one-91.vercel.app)
-[![Buy Me A Coffee](https://img.shields.io/badge/Support-Buy%20Me%20a%20Coffee-ffdd00?style=flat-square&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/aiworks)
+[![Buy Me A Coffee](https://img.shields.io/badge/Support-Buy%20Me%20a%20Coffee-ffdd00?style=flat-square&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/klarakovarova)
 
 </div>
 
@@ -115,7 +115,7 @@ Six free tools — no signup required, BYOK for unlimited use.
 
 If these tools save you time, consider supporting the work:
 
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/aiworks)
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/klarakovarova)
 
 Need custom AI integrations or a full-stack app? → **[AI Works](https://website-omega-one-91.vercel.app)**
 
