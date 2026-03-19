@@ -121,6 +121,16 @@ Need custom AI integrations or a full-stack app? → **[AI Works](https://websit
 
 ---
 
+## 🪙 Interested in Crypto?
+
+New to crypto trading? [Binance](https://www.binance.com/register?ref=12852887) is the world's largest exchange — 350+ coins, low fees, beginner-friendly.
+
+[![Sign Up on Binance](https://img.shields.io/badge/Sign%20Up%20on%20Binance-F0B90B?style=flat-square&logo=binance&logoColor=black)](https://www.binance.com/register?ref=12852887)
+
+> ⚠️ Crypto involves significant risk. Only invest what you can afford to lose. This is a referral link — we may earn a commission.
+
+---
+
 <div align="center">
 <sub>All tools are open-source and free to try. BYOK = Bring Your Own Key (your Anthropic API key, stored in your browser only).</sub>
 </div>
