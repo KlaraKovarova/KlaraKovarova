@@ -13,7 +13,7 @@
 
 ## 🛠️ AI Developer Tools
 
-Five free tools — no signup required, BYOK for unlimited use.
+Six free tools — no signup required, BYOK for unlimited use.
 
 ### 📝 ReadmeGen — AI README Generator
 > Paste a GitHub URL, get a professional `README.md` in seconds.
@@ -70,6 +70,21 @@ Five free tools — no signup required, BYOK for unlimited use.
 
 - Conventional Commits, Angular, or Simple style output
 - Paste a diff or describe changes in plain text
+- 3 free generations · BYOK for unlimited
+
+---
+
+### ⚙️ EnvGen·AI — AI .env File Generator
+> Paste your code or describe your stack, get a complete `.env.example` with defaults and docs.
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-env--gen.vercel.app-22c55e?style=flat-square&logo=vercel)](https://env-gen.vercel.app)
+[![Source](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/KlaraKovarova/ai-env-generator)
+![Next.js](https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js)
+![Claude API](https://img.shields.io/badge/Claude%20API-D97706?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+- Detects databases, auth, payments, monitoring, and more
+- Grouped output with inline documentation comments
 - 3 free generations · BYOK for unlimited
 
 ---
