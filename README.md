@@ -1,0 +1,96 @@
+<div align="center">
+
+# Hi, I'm Klara 👋
+
+**Building AI-powered developer tools — free, open-source, and ready to use in your browser.**
+
+[![Website](https://img.shields.io/badge/AI%20Works-aiworks.dev-6366f1?style=flat-square&logo=vercel&logoColor=white)](https://website-omega-one-91.vercel.app)
+[![Buy Me A Coffee](https://img.shields.io/badge/Support-Buy%20Me%20a%20Coffee-ffdd00?style=flat-square&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/aiworks)
+
+</div>
+
+---
+
+## 🛠️ AI Developer Tools
+
+Four free tools — no signup required, BYOK for unlimited use.
+
+### 📝 ReadmeGen — AI README Generator
+> Paste a GitHub URL, get a professional `README.md` in seconds.
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-readme--gen--sable.vercel.app-22c55e?style=flat-square&logo=vercel)](https://readme-gen-sable.vercel.app)
+[![Source](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/KlaraKovarova/ai-readme-generator)
+![Next.js](https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js)
+![Claude API](https://img.shields.io/badge/Claude%20API-D97706?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+- Analyses repo structure, package.json, and key source files automatically
+- 3 free generations · BYOK for unlimited · Edit & download output
+
+---
+
+### 🔍 CodeReview·AI — Instant AI Code Reviews
+> Paste any code snippet, get feedback on bugs, security, performance, and style.
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-code--review--topaz.vercel.app-22c55e?style=flat-square&logo=vercel)](https://code-review-topaz.vercel.app)
+[![Source](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/KlaraKovarova/ai-code-review)
+![Next.js](https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js)
+![Claude API](https://img.shields.io/badge/Claude%20API-D97706?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+- Catches bugs, security issues, N+1 queries, and style problems
+- Works with JavaScript, Python, Go, Rust, SQL, and more
+- Your code is never stored — stateless, privacy-first
+
+---
+
+### 🧪 TestGen·AI — AI Unit Test Generator
+> Paste any function or module, get complete runnable unit tests instantly.
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-unit--test--gen.vercel.app-22c55e?style=flat-square&logo=vercel)](https://unit-test-gen.vercel.app)
+[![Source](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/KlaraKovarova/ai-unit-test-generator)
+![Next.js](https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js)
+![Claude API](https://img.shields.io/badge/Claude%20API-D97706?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+- Supports Jest, pytest, Go testing, and Rust #[test]
+- Auto-detects language — no configuration needed
+- 3 free generations · BYOK for unlimited
+
+---
+
+### 🏢 AI Works — Agency Landing Page
+> Full-stack AI integrations, web apps, and automation for startups.
+
+[![Live Site](https://img.shields.io/badge/Live%20Site-AI%20Works-6366f1?style=flat-square&logo=vercel)](https://website-omega-one-91.vercel.app)
+[![Source](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/KlaraKovarova/ai-services-website)
+![Next.js](https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+- Open-source landing page template — fork and ship your own agency site
+
+---
+
+## 🔧 Tech Stack
+
+![Next.js](https://img.shields.io/badge/Next.js%2015-black?style=for-the-badge&logo=next.js)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Claude API](https://img.shields.io/badge/Claude%20API-D97706?style=for-the-badge)
+![Vercel](https://img.shields.io/badge/Vercel-black?style=for-the-badge&logo=vercel)
+
+---
+
+## ☕ Support
+
+If these tools save you time, consider supporting the work:
+
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/aiworks)
+
+Need custom AI integrations or a full-stack app? → **[AI Works](https://website-omega-one-91.vercel.app)**
+
+---
+
+<div align="center">
+<sub>All tools are open-source and free to try. BYOK = Bring Your Own Key (your Anthropic API key, stored in your browser only).</sub>
+</div>
